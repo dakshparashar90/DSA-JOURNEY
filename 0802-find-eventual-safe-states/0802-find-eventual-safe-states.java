@@ -1,40 +1,38 @@
 class Solution {
     public List<Integer> eventualSafeNodes(int[][] graph) {
-       
-        ArrayList<ArrayList<Integer>>adj=new ArrayList<>();
-
+        int v[]=new int[graph.length];
+        int path[]=new int[graph.length];
+        int check[]=new int[graph.length];
         for(int i=0;i<graph.length;i++){
-            adj.add(new ArrayList<>());
-        }
-        int indeg[]=new int[graph.length];
-        for(int i=0;i<graph.length;i++){
-            for(int it:graph[i]){
-                adj.get(it).add(i);
-                indeg[i]++;
+            if(v[i]==0){
+                dfs(i,graph,v,path,check);
             }
         }
-    
-      
-        Queue<Integer>q=new LinkedList<>();
-        for(int i=0;i<indeg.length;i++){
-            if(indeg[i]==0){
-                q.add(i);
+        List<Integer>list=new ArrayList<>();
+        for(int i=0;i<check.length;i++){
+            if(check[i]==1){
+                list.add(i);
             }
         }
-        ArrayList<Integer>ans=new ArrayList<>();
-        while(!q.isEmpty()){
-            int node=q.poll();
-            ans.add(node);
-            for(int it:adj.get(node)){
-                indeg[it]--;
-                if(indeg[it]==0){
-                    q.add(it);
-                }
-            }
-        }
-        
-      Collections.sort(ans);
-        return ans;
+        return list;
     }
+    public boolean dfs(int node ,int[][] graph,int v[],int path[],int check[]){
+        v[node]=1;
+        path[node]=1;
+        check[node]=0;
+        for(int it:graph[node]){
+            if(v[it]==0){
 
+                if(dfs(it,graph,v,path,check)==true){
+                return true;
+             }
+            }
+            else if(path[it]==1){
+                return true;
+            }
+        }
+        check[node]=1;
+        path[node]=0;
+        return false;
+    }
 }
