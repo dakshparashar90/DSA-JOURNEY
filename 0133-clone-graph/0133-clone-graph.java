@@ -36,7 +36,7 @@ class Solution {
     }
     public Node cloneGraph(Node node) {
         HashMap<Node,Node>mp=new HashMap<>();
-        dfs(node,mp);
-        return mp.get(node);
+      return  dfs(node,mp);
+       
     }
 }
