@@ -1,44 +1,43 @@
 class Solution {
-    public boolean canFinish(int V, int[][] edges) {
-              int[] deg=new int[V];
-        ArrayList<ArrayList<Integer>>adj=new ArrayList<>();
-        for(int i=0;i<V;i++){
+    public boolean canFinish(int numCourses, int[][] prerequisites) {
+        int indeg[] =new int[numCourses];
+        ArrayList<ArrayList<Integer>>adj= new ArrayList<>();
+        Queue<Integer>q=new LinkedList<>();
+        for(int i=0;i<numCourses;i++){
             adj.add(new ArrayList<>());
-            
         }
-        for(int arr[]:edges){
+
+        for(int arr[]:prerequisites){
             int u=arr[0];
             int v=arr[1];
-            
-            adj.get(u).add(v);
-            
+
+            adj.get(v).add(u);
+            indeg[u]++;
         }
-        
-        for(int i=0;i<V;i++){
-            for(int it:adj.get(i)){
-                deg[it]++;
-            }
-        }
-        
-        Queue<Integer>q=new LinkedList<>();
-        for(int i=0;i<V;i++){
-            if(deg[i]==0){
+
+        for(int i=0;i<numCourses;i++){
+            if(indeg[i]==0){
                 q.add(i);
+              
             }
         }
-        
-      int cnt=0;
+
+      int count=0;
+
         while(!q.isEmpty()){
-            int node=q.poll();
-           cnt++;
-            for(int it:adj.get(node)){
-                deg[it]--;
-                if(deg[it]==0){
-                    q.add(it);
+            int num=q.poll();
+
+           count++;
+
+            for(int i:adj.get(num)){
+                
+                indeg[i]--;
+                if(indeg[i]==0){
+                    q.add(i);
                 }
             }
         }
-        
-        return cnt==V?true:false;
+
+        return count==numCourses;
     }
 }
