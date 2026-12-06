@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0128-longest-consecutive-sequence) |
+| [0139-word-break](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0139-word-break) |
 | [0162-find-peak-element](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0162-find-peak-element) |
 | [0174-dungeon-game](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0174-dungeon-game) |
 | [0200-number-of-islands](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0200-number-of-islands) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0139-word-break](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0139-word-break) |
 | [0174-dungeon-game](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0174-dungeon-game) |
 | [0416-partition-equal-subset-sum](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0435-non-overlapping-intervals) |
@@ -95,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0022-generate-parentheses) |
+| [0139-word-break](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0151-reverse-words-in-a-string) |
 | [0332-reconstruct-itinerary](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0332-reconstruct-itinerary) |
 | [0345-reverse-vowels-of-a-string](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0345-reverse-vowels-of-a-string) |
@@ -147,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0133-clone-graph) |
 | [0138-copy-list-with-random-pointer](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0138-copy-list-with-random-pointer) |
+| [0139-word-break](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0139-word-break) |
 | [0160-intersection-of-two-linked-lists](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0160-intersection-of-two-linked-lists) |
 | [0347-top-k-frequent-elements](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0347-top-k-frequent-elements) |
 | [0424-longest-repeating-character-replacement](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0424-longest-repeating-character-replacement) |
@@ -499,4 +503,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0785-is-graph-bipartite) |
+## Trie
+|  |
+| ------- |
+| [0139-word-break](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0139-word-break) |
+## Memoization
+|  |
+| ------- |
+| [0139-word-break](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
