@@ -25,7 +25,7 @@ class Solution {
             int ap[]=pq.poll();
             int nd=ap[0];
             int dd=ap[1];
-
+        if (dd > dup[nd]) continue;
             for(int it[]:adj.get(nd)){
                 int nd2=it[0];
                 int dd2=it[1];
