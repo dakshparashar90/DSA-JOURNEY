@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0560-subarray-sum-equals-k) |
 | [0721-accounts-merge](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0721-accounts-merge) |
 | [0767-reorganize-string](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0767-reorganize-string) |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/3532-path-existence-queries-in-a-graph-i) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0721-accounts-merge) |
 | [0785-is-graph-bipartite](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0785-is-graph-bipartite) |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Graph Theory
@@ -191,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0802-find-eventual-safe-states) |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [2045-second-minimum-time-to-reach-destination](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/2045-second-minimum-time-to-reach-destination) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
@@ -299,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0802-find-eventual-safe-states) |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1367-linked-list-in-binary-tree](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1367-linked-list-in-binary-tree) |
 ## Breadth-First Search
@@ -517,6 +521,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0785-is-graph-bipartite) |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 ## Trie
 |  |
 | ------- |
