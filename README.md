@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1514-path-with-maximum-probability](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1514-path-with-maximum-probability) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2304-minimum-path-cost-in-a-grid](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/2304-minimum-path-cost-in-a-grid) |
+| [2812-find-the-safest-path-in-a-grid](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Dynamic Programming
 |  |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1091-shortest-path-in-binary-matrix](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1293-shortest-path-in-a-grid-with-obstacles-elimination) |
 | [2304-minimum-path-cost-in-a-grid](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/2304-minimum-path-cost-in-a-grid) |
+| [2812-find-the-safest-path-in-a-grid](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/2812-find-the-safest-path-in-a-grid) |
 ## String
 |  |
 | ------- |
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0162-find-peak-element) |
 | [0540-single-element-in-a-sorted-array](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0540-single-element-in-a-sorted-array) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0718-maximum-length-of-repeated-subarray) |
+| [2812-find-the-safest-path-in-a-grid](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Sliding Window
 |  |
@@ -180,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0785-is-graph-bipartite) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1319-number-of-operations-to-make-network-connected) |
+| [2812-find-the-safest-path-in-a-grid](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Graph Theory
 |  |
@@ -262,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0767-reorganize-string](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0767-reorganize-string) |
 | [1405-longest-happy-string](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1405-longest-happy-string) |
 | [1514-path-with-maximum-probability](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1514-path-with-maximum-probability) |
+| [2812-find-the-safest-path-in-a-grid](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/2812-find-the-safest-path-in-a-grid) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -337,6 +342,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1293-shortest-path-in-a-grid-with-obstacles-elimination) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [2045-second-minimum-time-to-reach-destination](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/2045-second-minimum-time-to-reach-destination) |
+| [2812-find-the-safest-path-in-a-grid](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/2812-find-the-safest-path-in-a-grid) |
 ## Linked List
 |  |
 | ------- |
