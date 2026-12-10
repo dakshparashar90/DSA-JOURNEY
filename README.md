@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1092-shortest-common-supersequence](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2304-minimum-path-cost-in-a-grid](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/2304-minimum-path-cost-in-a-grid) |
 ## Matrix
 |  |
@@ -201,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1514-path-with-maximum-probability](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1514-path-with-maximum-probability) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2045-second-minimum-time-to-reach-destination](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/2045-second-minimum-time-to-reach-destination) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/3532-path-existence-queries-in-a-graph-i) |
@@ -442,6 +444,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0210-course-schedule-ii) |
 | [0802-find-eventual-safe-states](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0802-find-eventual-safe-states) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Directed Acyclic Graph
 |  |
@@ -497,12 +500,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0743-network-delay-time](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1514-path-with-maximum-probability) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2045-second-minimum-time-to-reach-destination](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/2045-second-minimum-time-to-reach-destination) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1514-path-with-maximum-probability) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2045-second-minimum-time-to-reach-destination](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/2045-second-minimum-time-to-reach-destination) |
 ## K Shortest Path
 |  |
