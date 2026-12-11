@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0583-delete-operation-for-two-strings](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0583-delete-operation-for-two-strings) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0746-min-cost-climbing-stairs](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0746-min-cost-climbing-stairs) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0931-minimum-falling-path-sum](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0931-minimum-falling-path-sum) |
 | [1092-shortest-common-supersequence](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1143-longest-common-subsequence) |
@@ -200,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0685-redundant-connection-ii](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0685-redundant-connection-ii) |
 | [0743-network-delay-time](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0802-find-eventual-safe-states) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1319-number-of-operations-to-make-network-connected) |
@@ -269,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0347-top-k-frequent-elements) |
 | [0743-network-delay-time](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0743-network-delay-time) |
 | [0767-reorganize-string](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0767-reorganize-string) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 | [1405-longest-happy-string](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1405-longest-happy-string) |
 | [1514-path-with-maximum-probability](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1514-path-with-maximum-probability) |
@@ -315,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0721-accounts-merge](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0802-find-eventual-safe-states) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1319-number-of-operations-to-make-network-connected) |
@@ -341,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0721-accounts-merge](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0802-find-eventual-safe-states) |
 | [0909-snakes-and-ladders](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0909-snakes-and-ladders) |
 | [0994-rotting-oranges](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0994-rotting-oranges) |
@@ -504,6 +509,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 | [1514-path-with-maximum-probability](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1514-path-with-maximum-probability) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/dakshparashar90/DSA-JOURNEY/tree/master/1976-number-of-ways-to-arrive-at-destination) |
